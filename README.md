@@ -10,6 +10,14 @@
 
 > 此 IPA 未簽署，需用適用於目標 iPhone 的憑證與描述檔重新簽署才能安裝。真實 LINE 登入、抽選和背景續跑仍待完整實機驗證。
 
+## 全自動抽選畫面
+
+| 開抽時段 | 店家篩選 | 抽選明細 |
+| --- | --- | --- |
+| <img src="ios-app/docs/screenshots/auto-opening-times.png" width="270" alt="依開抽時間查看活動筆數、店家入口與未分類項目"> | <img src="ios-app/docs/screenshots/auto-store-filter.png" width="270" alt="店家複選、搜尋與各店符合筆數"> | <img src="ios-app/docs/screenshots/auto-draw-details.png" width="270" alt="批次統計與每筆店家、商品及抽選結果"> |
+
+以上為新版介面在模擬器擷取的畫面。店家和抽選結果為虛構示範資料。
+
 ## 預覽版怎麼用
 
 1. 打開「全自動」，點右上角的同步按鈕，取得 Funbox 與陀螺獵人的活動。兩份清單依優惠券連結比對並互補時間。
