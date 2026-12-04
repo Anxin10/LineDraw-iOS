@@ -4,9 +4,9 @@
 
 ## 下載 IPA 預覽版
 
-**LineDraw 1.2.0（34）** · iOS 26.0 或以上 · 需自行簽署
+**LineDraw 1.2.0（44）** · iOS 26.0 或以上 · 需自行簽署
 
-[下載 IPA](https://github.com/Anxin10/LineDraw-iOS/releases/download/v1.2.0-ipa-preview.2/LineDraw-1.2.0-34-unsigned.ipa) · [版本資訊](https://github.com/Anxin10/LineDraw-iOS/releases/tag/v1.2.0-ipa-preview.2) · [SHA-256 校驗檔](https://github.com/Anxin10/LineDraw-iOS/releases/download/v1.2.0-ipa-preview.2/SHA256SUMS.txt)
+[下載 IPA](https://github.com/Anxin10/LineDraw-iOS/releases/download/v1.2.0-ipa-preview.3/LineDraw-1.2.0-44-unsigned.ipa) · [版本資訊](https://github.com/Anxin10/LineDraw-iOS/releases/tag/v1.2.0-ipa-preview.3) · [SHA-256 校驗檔](https://github.com/Anxin10/LineDraw-iOS/releases/download/v1.2.0-ipa-preview.3/SHA256SUMS.txt)
 
 已核准的裝置可直接點同步，App 會在背景使用硬體金鑰驗證。IPA 內未預載活動清單或私人同步設定。
 
