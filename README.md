@@ -2,9 +2,13 @@
 
 在 iPhone 上整理 LINE 優惠券抽選。同步活動後，可依開抽時段、店家和地區選取一批，查看處理進度與結果。
 
-## IPA 預覽版已下架
+## 下載 IPA 預覽版
 
-這個版本的 IPA 已移除。新版清單同步將改為私人服務，僅開放已核准的裝置。
+**LineDraw 1.2.0（34）** · iOS 26.0 或以上 · 需自行簽署
+
+[下載 IPA](https://github.com/Anxin10/LineDraw-iOS/releases/download/v1.2.0-ipa-preview.2/LineDraw-1.2.0-34-unsigned.ipa) · [版本資訊](https://github.com/Anxin10/LineDraw-iOS/releases/tag/v1.2.0-ipa-preview.2) · [SHA-256 校驗檔](https://github.com/Anxin10/LineDraw-iOS/releases/download/v1.2.0-ipa-preview.2/SHA256SUMS.txt)
+
+已核准的裝置可直接點同步，App 會在背景使用硬體金鑰驗證。IPA 內未預載活動清單或私人同步設定。
 
 ## 全自動抽選畫面
 
@@ -16,7 +20,7 @@
 
 ## 預覽版怎麼用
 
-1. 打開「全自動」，點右上角的同步按鈕，取得 Funbox 與陀螺獵人的活動。兩份清單依優惠券連結比對並互補時間。
+1. 已核准的裝置打開「全自動」，點右上角的同步按鈕即可。兩份活動清單依優惠券連結比對並互補時間。
 2. 在「時間、店家與地區」選篩選條件。展開時段可看有哪些店家，也可單獨選「時間未分類」。
 3. 點「查看符合項目」核對店家與商品。完成 LINE 優惠券登入後，即可確認並開始批次。送出前會逐筆查詢活動狀態，結果會列在抽選明細。
 
