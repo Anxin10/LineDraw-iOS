@@ -1,20 +1,28 @@
 # LineDraw iOS
 
-原生 iPhone LINE 抽選工具，採 SwiftUI 與 Liquid Glass。同步活動清單、依地區與狀態多選篩選、依序抽選，並在手機保存參加紀錄。**LineDraw 無網站登入、無 VIP 驗證；LINE 本身仍須先登入。**
+在 iPhone 上整理 LINE 優惠券抽選。同步活動後，可依開抽時段、店家和地區選取一批，查看處理進度與結果。
 
-目前版本：**1.1.10（build 33），實驗版本**。教學更新：**2026/10/09**。自有程式碼採 **PolyForm Noncommercial 1.0.0**，限非商業使用；第三方元件保留各自授權。
+## 下載 IPA 預覽版
 
-新手機先閱讀[安裝手冊](docs/INSTALL_NEW_IPHONE.md)；目前仍需 LineDraw、DeviceRunner 與 LocalDevVPN。GitHub 下載不代表 IPA 可直接安裝到所有手機。更新內容見[版本修正紀錄](ios-app/CHANGELOG.md)。
+**LineDraw 1.2.0（33）** · 2026/12/04 · iOS 26.0 或以上
 
-<p>
-  <img src="ios-app/docs/screenshots/catalog-selected-light.png" width="250" alt="離線示範的抽選清單與玻璃分頁列">
-  <img src="ios-app/docs/screenshots/multi-select-filters.png" width="250" alt="地區與活動狀態多選篩選">
-  <img src="ios-app/docs/screenshots/history-light.png" width="250" alt="本機抽選紀錄">
-</p>
+**[下載 IPA](https://github.com/Anxin10/LineDraw-iOS/releases/download/v1.2.0-ipa-preview.1/LineDraw-1.2.0-33-unsigned.ipa)** · [發佈說明](https://github.com/Anxin10/LineDraw-iOS/releases/tag/v1.2.0-ipa-preview.1) · [SHA‑256 校驗碼](https://github.com/Anxin10/LineDraw-iOS/releases/download/v1.2.0-ipa-preview.1/SHA256SUMS.txt)
 
-以上為歷史版本的離線示範畫面，不是真實中獎紀錄。
+> 此 IPA 未簽署，需用適用於目標 iPhone 的憑證與描述檔重新簽署才能安裝。真實 LINE 登入、抽選和背景續跑仍待完整實機驗證。
 
-## 完整教學目錄
+## 預覽版怎麼用
+
+1. 打開「全自動」，點右上角的同步按鈕，取得 Funbox 與陀螺獵人的活動。兩份清單依優惠券連結比對並互補時間。
+2. 在「時間、店家與地區」選篩選條件。展開時段可看有哪些店家，也可單獨選「時間未分類」。
+3. 點「查看符合項目」核對店家與商品。完成 LINE 優惠券登入後，即可確認並開始批次。送出前會逐筆查詢活動狀態，結果會列在抽選明細。
+
+## 原始碼與舊版安裝
+
+本次 IPA 由目前 iOS 工作區建置。GitHub 自動附上的 Source code ZIP／tar.gz 對應既有分支基準，與此 IPA 的建置內容有差異。
+
+下方教學及[舊版安裝手冊](docs/INSTALL_NEW_IPHONE.md)適用於原始碼建置和 DeviceRunner／LocalDevVPN 模式。自有程式碼採 **PolyForm Noncommercial 1.0.0**，限非商業使用。第三方元件保留各自授權。
+
+## 舊版建置與 WDA 教學
 
 1. [先了解安裝範圍與必要條件](#requirements)
 2. [下載、安裝與設定 Xcode](#xcode)
